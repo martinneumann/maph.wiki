@@ -26,6 +26,7 @@ This app can help solving the well maintenance problem by:
 * showing malfunctioning wells/working wells on a map
 * giving users the possibility to report broken wells with detailed problem descriptions
 * giving communities the possibility to collect data on water quality or maintenance schedules
+* allows inter-village communication and skill exchange in case of well failure
 
 # Who is this app for?
 
