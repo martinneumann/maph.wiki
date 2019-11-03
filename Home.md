@@ -8,7 +8,7 @@ Reporting and fixing broken down wells can take a long time. Using an applicatio
 
 The most vulnerable populations require access to clean drinking water to keep healthy. In regions where a central pipe system does not exist yet, people rely on cisterns or wells.
 
-NGOs often focus on building wells, while long-term maintenance is an afterthought [citation needed].
+NGOs often focus on building wells, while long-term maintenance is an [afterthought](https://www.theguardian.com/society/katineblog/2009/mar/26/water-projects-wasted-money). Without proper communication between the beneficiaries and NGOs, wells often don't exactly meet the population's requirements or are soon in a state of disrepair.
 
 # Who is this app for?
 
