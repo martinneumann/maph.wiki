@@ -58,53 +58,30 @@ The villagers are using the app to
 [1]: https://www.unicef.de/informieren/ueber-uns/unicef-einfach-erklaert
 [2]: https://www.unicef.de/informieren/projekte/afrika-2244/aethiopien-19270/wasserversorgung/9876
 
-#### Goal 1
+#### Goal 1: The app has an overview of intact and defective wells of the region Ethiopia.
 
-##### Feature 1
+##### Feature 1.1: An interactive (zoom) map on which wells are displayed is included in the app.
+
 
 <details open>
   <summary>User Story ID 1.1</summary>
   <ul>
-    <li>Listen sind möglich</li>
-    <li>mit dem üblichen Aufbau</li>
+    <li>List</li>
+    <li>list</li>
   </ul>
   <p>sometext</p>
 </details>
 
-<details open>
+<details>
   <summary>User Story ID 1.2</summary>
   <ul>
-    <li>Listen sind möglich</li>
-    <li>mit dem üblichen Aufbau</li>
-  </ul>
-  <p>sometext</p>
-</details>
-
-##### Feature 2
-
-<details open>
-  <summary>User Story ID 2.1</summary>
-  <p> As User I would like a list. </p>
-  <ul>
     <li>List</li>
     <li>list</li>
   </ul>
   <p>sometext</p>
 </details>
 
-<details open>
-  <summary>User Story ID 2.2</summary>
-  <p> As User I would like a list. </p>
-  <ul>
-    <li>List</li>
-    <li>list</li>
-  </ul>
-  <p>sometext</p>
-</details>
-
-#### Goal 2
-
-##### Feature 1
+##### Feature 1.2: There is an indicator on which you can see whether the well is intact or defective.
 
 <details>
   <summary>User Story ID 2.1</summary>
@@ -126,7 +103,284 @@ The villagers are using the app to
   <p>sometext</p>
 </details>
 
-##### Feature 2
+##### Feature 1.3: Wells can be marked as intact or defective.
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+##### Feature 1.4: New wells can be added.
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+##### Feature 1.5: Wells can be removed.
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+##### Feature 1.6: As soon as wells are marked as defective, a message is sent to the responsible person.
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+#### Goal 2: You can keep a log in the app about maintenance tasks that are performed on a wells were carried out.
+
+##### Feature 2.1: A protocol form can be selected for a well.
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+##### Feature 2.2: The protocol form can be filled in and saved.
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+##### Feature 2.3: There is an overview of existing protocols per well.
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+#### Goal 3: Standard errors at the well can be corrected with the help of instructions.
+
+##### Feature 3.3:
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+#### Goal 4: Defective parts can be ordered.
+
+##### Feature 4.1:
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+#### Goal 5: The income from water distribution can be managed.
+
+##### Feature 5.1:
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+#### Goal 6: The water distribution can be managed.
+
+##### Feature 6.1:
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+#### Goal 7: Messages can be exchanged.
+
+##### Feature 7.1:
+
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+#### Goal 8: There is an API for UNICEF with which the status of the wells can be viewed and a donation campaign can be triggered in the case of defective wells.
+
+##### Feature 8.1:
+
 <details>
   <summary>User Story ID 2.1</summary>
   <p> As User I would like a list. </p>
