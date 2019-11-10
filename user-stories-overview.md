@@ -1,4 +1,4 @@
-#User stories logbook
+# User stories logbook
 
 The following table logs the status of the user stories.
 Four possible stati are defined. 
