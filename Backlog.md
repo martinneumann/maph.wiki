@@ -65,22 +65,27 @@ The villagers are using the app to
 
 <details open>
   <summary>User Story ID 1.1</summary>
-  <p>As a well user I want to know where the local wells are located.</p>
+  <p>As a general app user I want to know where the local wells are located.</p>
   <p>DoD:</p>
   <ul>
-    <li>Wells are displayed </li>
-    <li>Wells status is desplayed as saved, operational </li>
+    <li>Wells are displayed in a map</li>
   </ul>
-  <p>sometext</p>
 </details>
 
 <details>
   <summary>User Story ID 1.2</summary>
+<p>As general app user I can see the status of wells.</p>
   <ul>
-    <li>List</li>
-    <li>list</li>
+    <li>Wells status is displayed in different colors as saved (green), unoperational (red), under maintenance (yellow)</li>
   </ul>
-  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 1.3</summary>
+<p>As a general app user I can select a well to see more detailed information.</p>
+  <ul>
+    <li>Wells status is displayed in different colors as saved (green), unoperational (red), under maintenance (yellow)</li>
+  </ul>
 </details>
 
 ##### Feature 1.2: There is an indicator on which you can see whether the well is intact or defective.
