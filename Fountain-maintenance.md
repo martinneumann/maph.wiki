@@ -4,7 +4,7 @@ Most NGO's projects for construction and maintenance fountains intends that loca
 # Maintenance - Developing countries
 Most singnicifant problem for maintenance is availability of spare parts. Fountains are built with modern technology from industrial countries. The project Kommunal Dreieckspartnerschaft had build a warehouse for spare parts before maintenance could begin [1].
 
-For local maintenance trained technicians educate local worker to maintain their fountains.
+For local maintenance, trained technicians educate local worker to maintain their fountains [1 , 2].
 
 ## Hazards [3]
 * Industrial drainage
