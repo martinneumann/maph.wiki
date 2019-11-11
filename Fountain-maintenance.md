@@ -3,6 +3,8 @@ Most NGO's projects for construction and maintenance fountains intends that loca
 
 # Maintenance
 
+## Developing countries
+
 ## Hazards [3]
 * Industrial drainage
 * Waste water
