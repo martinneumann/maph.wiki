@@ -60,11 +60,14 @@ The villagers are using the app to
 
 # Application Goals
 
-* Users can find wells using a map
-* Users can see the status of a well
-* Users can order/issue maintenance tasks
-
-
+1. Users can find wells using a map
+2. Users can see the status and further information of a well
+3. Users can see a well's maintenance history
+4. Users can order/issue maintenance tasks
+5. Users can receive information about how to repair a well
+6. Users can report well malfunction
+7. Users can receive data about the drinking water coverage
+8. Well financial information is available in the application
 
 #### Goal 1: The app has an overview of intact and defective wells of the region Ethiopia.
 
