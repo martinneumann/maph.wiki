@@ -62,9 +62,8 @@ The villagers are using the app to
 
 ##### Feature 1.1: An interactive (zoom) map on which wells are displayed is included in the app.
 
-
 <details open>
-  <summary>User Story ID 1.1</summary>
+  <summary>User Story ID 1.1.1</summary>
   <p>As a general app user I want to know where the local wells are located.</p>
   <p>DoD:</p>
   <ul>
@@ -72,42 +71,24 @@ The villagers are using the app to
   </ul>
 </details>
 
-<details>
-  <summary>User Story ID 1.2</summary>
-<p>As general app user I can see the status of wells.</p>
-  <ul>
-    <li>Wells status is displayed in different colors as saved (green), unoperational (red), under maintenance (yellow)</li>
-  </ul>
-</details>
-
-<details>
-  <summary>User Story ID 1.3</summary>
-<p>As a general app user I can select a well to see more detailed information.</p>
-  <ul>
-    <li>Wells status is displayed in different colors as saved (green), unoperational (red), under maintenance (yellow)</li>
-  </ul>
-</details>
-
 ##### Feature 1.2: There is an indicator on which you can see whether the well is intact or defective.
 
 <details>
-  <summary>User Story ID 2.1</summary>
-  <p> As User I would like a list. </p>
+  <summary>User Story ID 1.2.1</summary>
+<p>As general app user I can see the status of wells.</p>
+<p>DoD:</p>
   <ul>
-    <li>List</li>
-    <li>list</li>
+    <li>Wells status is displayed in different colors as saved (green), unoperational (red), under maintenance (yellow)</li>
   </ul>
-  <p>sometext</p>
 </details>
 
 <details>
-  <summary>User Story ID 2.2</summary>
-  <p> As User I would like a list. </p>
+  <summary>User Story ID 1.2.2</summary>
+<p>As a general app user I can select a well to see more detailed information.</p>
+<p>DoD:</p>
   <ul>
-    <li>List</li>
-    <li>list</li>
+    <li>Wells status is displayed in different colors as saved (green), unoperational (red), under maintenance (yellow)</li>
   </ul>
-  <p>sometext</p>
 </details>
 
 ##### Feature 1.3: Wells can be marked as intact or defective.
@@ -198,29 +179,70 @@ The villagers are using the app to
   <p>sometext</p>
 </details>
 
-#### Goal 2: You can keep a log in the app about maintenance tasks that are performed on a well that were carried out.
+#### Goal 2: You can keep a log in the app about maintenance tasks that are performed on a wells were carried out.
 
-##### Feature 2.1: A maintenance protocol form can be filled out for a well.
+##### Feature 2.1: A protocol form can be selected for a well.
 
 <details>
   <summary>User Story ID 2.1</summary>
-  <p>As a water committee member/technician, I want to be able to update a well's maintenance history.</p>
-  DoD:
+  <p> As User I would like a list. </p>
   <ul>
-    <li>The application offers a protocol form that allows users to detail a new maintenance task.</li>
-    <li>The form should include: Title of the task, date of entry, date of beginning of construction, projected end date of construction, cost, labor details, used parts, due date for next maintenance, responsible parties.</li>
+    <li>List</li>
+    <li>list</li>
   </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+##### Feature 2.2: The protocol form can be filled in and saved.
+<details>
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
 </details>
 
 ##### Feature 2.3: There is an overview of existing protocols per well.
 <details>
-  <summary>User Story ID 2.3</summary>
-  <p>As a general user of the application, I want to be informed about a well's maintenance history/log.</p>
-  DoD:
+  <summary>User Story ID 2.1</summary>
+  <p> As User I would like a list. </p>
   <ul>
-    <li>Each well has a maintenance log about every maintenance action that was taken (protocol log).</li>
-    <li>Maintenance information details what was done at what point in time and includes cost of investment.</li>
+    <li>List</li>
+    <li>list</li>
   </ul>
+  <p>sometext</p>
+</details>
+
+<details>
+  <summary>User Story ID 2.2</summary>
+  <p> As User I would like a list. </p>
+  <ul>
+    <li>List</li>
+    <li>list</li>
+  </ul>
+  <p>sometext</p>
 </details>
 
 #### Goal 3: Standard errors at the well can be corrected with the help of instructions.
