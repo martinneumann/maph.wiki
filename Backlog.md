@@ -58,6 +58,14 @@ The villagers are using the app to
 [1]: https://www.unicef.de/informieren/ueber-uns/unicef-einfach-erklaert
 [2]: https://www.unicef.de/informieren/projekte/afrika-2244/aethiopien-19270/wasserversorgung/9876
 
+# Application Goals
+
+* Users can find wells using a map
+* Users can see the status of a well
+* Users can order/issue maintenance tasks
+
+
+
 #### Goal 1: The app has an overview of intact and defective wells of the region Ethiopia.
 
 ##### Feature 1.1: An interactive (zoom) map on which wells are displayed is included in the app.
