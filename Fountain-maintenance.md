@@ -2,7 +2,7 @@
 Most NGO's projects for construction and maintenance fountains intends that local population shall pay the costs. Several concepts based on vision that the costs for maintenance are compensated by the profits from the sale of drinking water [1].
 
 # Maintenance - Developing countries
-Most singnicifant problem for maintenance is availability of spare parts. Fountains are built with modern technology from industrial countries. The project Kommunal Dreieckspartnerschaft had build a warehouse for spare parts before maintenance could begin [1].
+Most significant problem for maintenance is availability of spare parts. Fountains are built with modern technology from industrial countries. The project Kommunal Dreieckspartnerschaft had build a warehouse for spare parts before maintenance could begin [1].
 
 For local maintenance, trained technicians educate local worker to maintain their fountains [1 , 2].
 
