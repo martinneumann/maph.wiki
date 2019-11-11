@@ -65,9 +65,11 @@ The villagers are using the app to
 
 <details open>
   <summary>User Story ID 1.1</summary>
+  <p>As a well user I want to know where the local wells are located.</p>
+  <p>DoD:</p>
   <ul>
-    <li>List</li>
-    <li>list</li>
+    <li>Wells are displayed </li>
+    <li>Wells status is desplayed as saved, operational </li>
   </ul>
   <p>sometext</p>
 </details>
