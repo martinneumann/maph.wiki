@@ -1,6 +1,7 @@
 # Database scheme
 ![ER diagram](https://imgur.com/a/zpurfDG)
 ![test](https://imgur.com/a/zpurfDG)
+<img src="https://imgur.com/a/zpurfDG" width=800 />
 
 # Necessary API calls
 
