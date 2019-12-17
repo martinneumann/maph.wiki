@@ -55,7 +55,7 @@
 **LifeCycleIssue**
 1. Create Issue in Well (Any)
 	* **ID**
-        * WellID
+	* WellID
 	* Description
 	* CreationDate
 	* Image
