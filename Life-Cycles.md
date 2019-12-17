@@ -11,7 +11,7 @@
 	* Image
 	* StatusHistory []
 		* **ID**
-		* Status: "New well"
+		* Description: "New well"
 		* HasWater: true
 		* Confirmed: true
 		* StatusChangeDate
