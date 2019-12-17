@@ -14,7 +14,7 @@
 		* Description: "New well"
 		* HasWater: true
 		* Confirmed: true
-		* StatusChangeDate
+		* StatusChangedDate
 	* Location
 		* Longitude
 		* Latitude
