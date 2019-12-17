@@ -30,7 +30,6 @@
 			* Description
 		* Particularity
 		* Depth
-	* Issues []
 2. Add Status to History if Issue occurs (Any)
 	* **ID**
 	* Description: "Issue reported"
@@ -56,6 +55,7 @@
 **LifeCycleIssue**
 1. Create Issue in Well (Any)
 	* **ID**
+        * WellID
 	* Description
 	* CreationDate
 	* Image
