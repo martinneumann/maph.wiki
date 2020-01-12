@@ -6,3 +6,20 @@ The death of children from diarrhoeal diseases caused by contaminated drinking w
 
 [![Global Causes of Child Deaths](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.jhsph.edu%2Fsebin%2Fh%2Fc%2Fglobal-causes-of-child-deaths-Black_et_al_2010.jpg&f=1&nofb=1)](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
 Figure 1
+
+# Summary
+
+The Well Water Maintenance project supports the self-administration of water projects in countries with difficult access to clean drinking water. It is a well management system that enables the self-management of wells. UNICEF has appointed local well committees for the self-managed maintenance of the wells. These committees are formed by the villagers and have the task of maintaining the wells. The committees are an important element in ensuring a constant supply of drinking water, as there must be responsible persons and technicians on site to maintain the wells. If there are no responsible persons in a village with wells, it was found that the wells decay very quickly after construction and access to drinking water is no longer possible. 
+
+The special thing about this project is that the management of the wells is made transparent. 
+Every villager can find wells with the help of the application and report errors immediately. The technician is informed and can locate the well and correct the fault on site with the help of instructions. If parts need to be ordered, they can be ordered immediately from the warehouse or from the well builder via the application. The NGO's see the condition of the wells and can collect donations for defective wells if reinvestment in components is necessary.
+Donors can also channel their donations directly into projects or components. This creates a transparent network of people responsible for the continuous supply of drinking water.
+
+
+
+# Business Model Canvas
+# Sources
+
+1. [Businessplan list of content](https://www.existenzgruender.de/SharedDocs/Downloads/DE/Checklisten-Uebersichten/Businessplan/02_uebersicht-Was-gehoert-Businessplan.pdf?__blob=publicationFile)
+2. [Medizinproduktgesetz](https://www.gesetze-im-internet.de/mpg/__3.html)
+3. [Haupttodesursache von Kindern unter fünf Jahren](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
