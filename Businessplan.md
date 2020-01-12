@@ -15,6 +15,11 @@ The special thing about this project is that the management of the wells is made
 Every villager can find wells with the help of the application and report errors immediately. The technician is informed and can locate the well and correct the fault on site with the help of instructions. If parts need to be ordered, they can be ordered immediately from the warehouse or from the well builder via the application. The NGO's see the condition of the wells and can collect donations for defective wells if reinvestment in components is necessary.
 Donors can also channel their donations directly into projects or components. This creates a transparent network of people responsible for the continuous supply of drinking water.
 
+Customers are well constructors, the government in developing countries and non-governmental organization (NGO)s, especially UNICEF. A dissemination and testing of the application is planned through UNICEF and through people who accompany projects in Ethiopia within the framework of a voluntary social year.
+
+The financing of the project is solved by the donations of the NGO's. The use of each well will be charged. Per well five Euros are needed per year to reach an annual turnover of 200000 Euros per year with an initial number of 40000 wells. Based on five developers with an annual salary of 80000 Euros plus additional costs, a total of 628000 Euros are needed per year. The other 428000 Euros needed are to be financed by subsidies for the first three years. With two additional NGOs and an availability of 400000 wells per NGO, the costs are covered without subsidies.
+
+The application will be an open source application, so that a community can be created in which everyone can further develop the application.
 
 
 # Business Model Canvas
