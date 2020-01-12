@@ -1,8 +1,8 @@
 # Businessplan
 
 # Medical Product
-According to the intended purpose of the application "Well Water Maintenance" it is to be classified as a medical device. Well Water Maintenance is used for the monitoring or prevention of diseases that can arise from contaminated drinking water. This includes above all diarrhoea. The second most frequent cause of death of children under five years of age is diarrhoea. [3] 
-The death of children from diarrhoeal diseases caused by contaminated drinking water can be minimised by the care and maintenance of drinking water wells. Figure 1 shows the causes of child deaths worldwide in 2008, with diarrhoeal diseases accounting for 14%. This proportion can be reduced by the continuous supply of clean drinking water and thus diseases can be prevented.
+According to the intended purpose of the application "Well Water Maintenance" it is to be classified as a medical device. Well Water Maintenance is used for the monitoring or prevention of diseases that can arise from contaminated drinking water.[1] 
+This includes above all diarrhoea. The second most frequent cause of death of children under five years of age is diarrhoea. The death of children from diarrhoeal diseases caused by contaminated drinking water can be minimised by the care and maintenance of drinking water wells. Figure 1 shows the causes of child deaths worldwide in 2008, with diarrhoeal diseases accounting for 14%. This proportion can be reduced by the continuous supply of clean drinking water and thus diseases can be prevented. [2] 
 
 [![Global Causes of Child Deaths](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.jhsph.edu%2Fsebin%2Fh%2Fc%2Fglobal-causes-of-child-deaths-Black_et_al_2010.jpg&f=1&nofb=1)](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
 Figure 1
@@ -34,6 +34,5 @@ There are risks in the establishment of the application in the villages. The wat
 ![IMG_2760](https://user-images.githubusercontent.com/15002191/72224996-9891cf00-3580-11ea-93f9-19d4a297d949.JPG)
 # Sources
 
-1. [Businessplan list of content](https://www.existenzgruender.de/SharedDocs/Downloads/DE/Checklisten-Uebersichten/Businessplan/02_uebersicht-Was-gehoert-Businessplan.pdf?__blob=publicationFile)
-2. [Medizinproduktgesetz](https://www.gesetze-im-internet.de/mpg/__3.html)
-3. [Haupttodesursache von Kindern unter fünf Jahren](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
+1. [Medical Device Law](https://www.gesetze-im-internet.de/mpg/__3.html)
+2. [Global Causes of Child Death](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
