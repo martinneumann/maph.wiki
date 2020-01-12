@@ -21,6 +21,13 @@ The financing of the project is solved by the donations of the NGO's. The use of
 
 The application will be an open source application, so that a community can be created in which everyone can further develop the application.
 
+Vision Statement
+For people without access to clean drinking water via wells, we offer a transparent well management system to enable the public maintenance of drinking water wells to be self-managed. A special feature is the establishment of a worldwide network for self-help.
+We are stackoverflow for wells.
+
+Our goal is to strengthen a self-governing and continuous supply of drinking water in developing countries, so that access to clean drinking water can be taken for granted.
+
+There are risks in the establishment of the application in the villages. The water committees must see the application as support for their work. Furthermore, the creation of a network is only possible if everyone participates. NGOs, well constructors, water committee members, donors and villagers must see an added value in the use of the application. In the first few years, the costs could pose a risk. If NGO's have no funds left for the application, the application will not be financeable.
 
 # Business Model Canvas
 # Sources
