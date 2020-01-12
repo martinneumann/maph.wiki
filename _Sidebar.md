@@ -6,7 +6,7 @@
 * [Regions for Waterprojects in Africa][regions]
 
 ## Businessplan
-
+* [Businessplan][businessplan]
 ## Projectmanagemnt
 * [[WIP]:User Story Worksheet][userstory]
 * [Backlog][backlog]
@@ -28,3 +28,4 @@
 [tableus]: https://github.com/martinneumann/maph/wiki/User-Stories-Table
 [datastructure]: https://github.com/martinneumann/maph/wiki/Data-structure
 [lifecycles]: https://github.com/martinneumann/maph/wiki/Life-Cycles
+[businessplan]: https://github.com/martinneumann/maph/wiki/Businessplan
