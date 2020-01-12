@@ -30,6 +30,8 @@ Our goal is to strengthen a self-governing and continuous supply of drinking wat
 There are risks in the establishment of the application in the villages. The water committees must see the application as support for their work. Furthermore, the creation of a network is only possible if everyone participates. NGOs, well constructors, water committee members, donors and villagers must see an added value in the use of the application. In the first few years, the costs could pose a risk. If NGO's have no funds left for the application, the application will not be financeable.
 
 # Business Model Canvas
+
+![IMG_2760](https://user-images.githubusercontent.com/15002191/72224996-9891cf00-3580-11ea-93f9-19d4a297d949.JPG)
 # Sources
 
 1. [Businessplan list of content](https://www.existenzgruender.de/SharedDocs/Downloads/DE/Checklisten-Uebersichten/Businessplan/02_uebersicht-Was-gehoert-Businessplan.pdf?__blob=publicationFile)
