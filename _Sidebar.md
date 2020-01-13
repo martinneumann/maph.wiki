@@ -3,6 +3,7 @@
 
 ## General Project Information
 * [Fountain Maintenance][fountain]
+* [Predictive Maintenance][predictive]
 * [Regions for Waterprojects in Africa][regions]
 
 ## Businessplan
@@ -31,3 +32,4 @@
 [lifecycles]: https://github.com/martinneumann/maph/wiki/Life-Cycles
 [businessplan]: https://github.com/martinneumann/maph/wiki/Businessplan
 [canvas]: https://github.com/martinneumann/maph/wiki/Business-Model-Canvas
+[predictive]: https://github.com/martinneumann/maph/wiki/Predictive-Maintenance
