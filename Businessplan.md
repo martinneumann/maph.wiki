@@ -12,7 +12,16 @@ We are stackoverflow for wells.
 
 # Founder
 
+The application was initiated as part of a study project. The first prototype was created from it, which is being further developed by two developers from this project as a gGmbH and brought to UNICEF. The developers are students in the master program Applied Computer Science. They bring along knowledge in programming as well as from the economy.
+
 # Legal Form
+
+Since the company is not profit-oriented, the legal form
+"gemeinnützige GmbH" (gGmbH) was elected. That brings focusing advantages:
+
+* Limited liability
+* Tax advantages
+* Minimum capital contribution of EUR 25 000
 
 # Product
 
