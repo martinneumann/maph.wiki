@@ -60,13 +60,25 @@ One marketing strategy could be cooperation with water companies like St. Leonha
 
 # Financing
 
+The financing is shown in detail in the Financing table. All costs incurred are listed there. The WellisWell company does not have any calculations of turnover and profits, as the company is a non-profit enterprise. The goal is to provide a constant access to clean water in developing countries. The company is financed by support programs and donations, which are collected by donation projects or development policy organs of the United Nations such as UNICEF. Living costs, liquidity and investments are considered.
+
+The cost of living is estimated at 1629.00 euros per month and employee. The data is based on the structure of private household consumption expenditure according to the 2017 household type of the Federal Statistical Office. [4] This includes private consumption expenditure such as food, beverages and tobacco, clothing and shoes, housing, energy, housing maintenance, health, etc.
+To calculate wage costs, insurance and taxes are added to the cost of living. This results in a total gross salary of 2770.77 euros per month. Unforeseen events such as illness are covered by the daily sickness benefit insurance.
+
+To determine liquidity, the personnel costs for two employees, rental costs and incidental expenses for a 30 square meter office in Berlin are considered. The maintenance of the office and bookkeeping is also covered by the developers.
+
+Investment costs include the office equipment and hardware and software.
+
+In total, the investment of the office in the first year will cost more than 11000 Euros. Added to this are the total monthly costs of 77576.40 Euros plus the costs of founding the office, which results in a capital requirement of 114876.40 Euros in the first year.
+
 # Risk Analysis
+
+There are risks in the establishment of the application in the villages. The water committees must see the application as a support for their work. Furthermore, the creation of a network is only possible if everyone participates. NGOs, well constructors, water committee members, donors and villagers must see an added value in the use of the application. To this end, it is planned that development workers accompany the well committees on site. The development of the application in detail is to be arranged together with the well committees, so that the identification of the application by the co-determination is given.
+
+In the first few years, the costs could pose a risk. If NGOs have no donations left for application, the application will not be financeable. Then own funds can be applied for. In this way WellisWell could support UNICEF as an independent company.
 
 
 # Sources
-
-1. [Medical Device Law](https://www.gesetze-im-internet.de/mpg/__3.html)
-2. [Global Causes of Child Death](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
 
 1. [Lebenshaltungskosten](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-haushaltstyp-lwr.html?view=main)
 2. [Netto-Brutto-Rechner](https://www.rechner.pro/netto-brutto-rechner/)
