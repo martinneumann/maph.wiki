@@ -7,8 +7,9 @@
 * [Regions for Waterprojects in Africa][regions]
 
 ## Businessplan
-* [Business Model Canvas][canvas]
 * [Businessplan][businessplan]
+* [Business Model Canvas][canvas]
+* [Finance Plan][finance]
 ## Projectmanagemnt
 * [[WIP]:User Story Worksheet][userstory]
 * [Backlog][backlog]
@@ -33,3 +34,4 @@
 [businessplan]: https://github.com/martinneumann/maph/wiki/Businessplan
 [canvas]: https://github.com/martinneumann/maph/wiki/Business-Model-Canvas
 [predictive]: https://github.com/martinneumann/maph/wiki/Predictive-Maintenance
+[finance]: https://github.com/martinneumann/maph/wiki/Finance-Plan
