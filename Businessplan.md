@@ -1,11 +1,35 @@
 # Businessplan
 
-# Medical Product
-According to the intended purpose of the application "Well Water Maintenance" it is to be classified as a medical device. Well Water Maintenance is used for the monitoring or prevention of diseases that can arise from contaminated drinking water.[1] 
-This includes above all diarrhoea. The second most frequent cause of death of children under five years of age is diarrhoea. The death of children from diarrhoeal diseases caused by contaminated drinking water can be minimised by the care and maintenance of drinking water wells. Figure 1 shows the causes of child deaths worldwide in 2008, with diarrhoeal diseases accounting for 14%. This proportion can be reduced by the continuous supply of clean drinking water and thus diseases can be prevented. [2] 
+The Wellis Well project supports the self-administration of water projects in countries with difficult access to clean drinking water. It is a well management system that allows the maintenance of wells to be organised in a self-managed way.
 
-[![Global Causes of Child Deaths](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.jhsph.edu%2Fsebin%2Fh%2Fc%2Fglobal-causes-of-child-deaths-Black_et_al_2010.jpg&f=1&nofb=1)](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
-Figure 1
+The application will be an open source application so that a community can be created where everyone can develop the application further.
+
+The goal is to strengthen a self-managed and continuous supply of drinking water in developing countries, so that access to clean drinking water can be taken for granted.
+
+Vision Statement
+For people without access to clean drinking water via wells, we offer a transparent well management system to enable the public maintenance of drinking water wells to be self-managed. A special feature is the establishment of a worldwide network for self-help.
+We are stackoverflow for wells.
+
+# Founder
+
+# Legal Form
+
+# Product
+
+# Customers
+
+# Competitive Analysis
+
+# Channel
+
+# Marketing
+
+# Financing
+
+# Risk Analysis
+
+
+
 
 # Summary
 
@@ -17,21 +41,10 @@ Donors can also channel their donations directly into projects or components. Th
 
 Customers are well constructors, the government in developing countries and non-governmental organization (NGO)s, especially UNICEF. A dissemination and testing of the application is planned through UNICEF and through people who accompany projects in Ethiopia within the framework of a voluntary social year.
 
-The financing of the project is solved by the donations of the NGO's. The use of each well will be charged. Per well five Euros are needed per year to reach an annual turnover of 200000 Euros per year with an initial number of 40000 wells. Based on five developers with an annual salary of 80000 Euros plus additional costs, a total of 628000 Euros are needed per year. The other 428000 Euros needed are to be financed by subsidies for the first three years. With two additional NGOs and an availability of 400000 wells per NGO, the costs are covered without subsidies.
 
-The application will be an open source application, so that a community can be created in which everyone can further develop the application.
-
-Vision Statement
-For people without access to clean drinking water via wells, we offer a transparent well management system to enable the public maintenance of drinking water wells to be self-managed. A special feature is the establishment of a worldwide network for self-help.
-We are stackoverflow for wells.
-
-Our goal is to strengthen a self-governing and continuous supply of drinking water in developing countries, so that access to clean drinking water can be taken for granted.
 
 There are risks in the establishment of the application in the villages. The water committees must see the application as support for their work. Furthermore, the creation of a network is only possible if everyone participates. NGOs, well constructors, water committee members, donors and villagers must see an added value in the use of the application. In the first few years, the costs could pose a risk. If NGO's have no funds left for the application, the application will not be financeable.
 
-# Business Model Canvas
-
-![IMG_2760](https://user-images.githubusercontent.com/15002191/72224996-9891cf00-3580-11ea-93f9-19d4a297d949.JPG)
 # Sources
 
 1. [Medical Device Law](https://www.gesetze-im-internet.de/mpg/__3.html)
