@@ -25,7 +25,26 @@ Since the company is not profit-oriented, the legal form
 
 # Product
 
+UNICEF has appointed so-called well committees on site for the self-managed maintenance of the wells. These committees are formed by the villagers and have the task of maintaining the wells. The committees are an important element in ensuring a constant supply of drinking water, as there must be responsible persons and technicians on site to maintain the wells. If there are no responsible persons in a village with wells, it was found that the wells decay very quickly after construction and access to drinking water is no longer possible. The special thing about this project is that the management of the wells is made transparent.
+
+Every villager can find wells with the help of the application and report errors immediately. The technician is informed and can locate the well and correct the fault on site with the help of instructions. If parts need to be ordered, they can be ordered immediately from the warehouse or from the well builder via the application. The NGO's see the condition of the wells and can collect donations for defective wells if reinvestment in components is necessary.
+Donors can also channel their donations directly into projects or components. A special feature of the application is that it creates a transparent network of people responsible for the continuous supply of drinking water and guarantees constant access to clean drinking water in the villages.
+
+Ethiopia was initially chosen as the region because UNICEF water projects were implemented there. A detailed decision can be found in the chapter Regions for Water Projects in Africa.
+
+The application was developed with the help of user stories. The state of development can be tracked through the implementation of the user stories.
+
+For a realistic application, tests in the villages and contact to the water committees are needed. Together with the water committees, the application should receive support such as videos or picture galleries for repair solutions.
+
+An accounting system can be implemented in perspective. The wells could be maintained with the income. In addition, the donation of a contribution promotes the acceptance and appreciation of the wells.
+
+The prediction of the repair of well parts is possible with the help of AI. This is described in detail in the chapter Predictive Maintenance.
+
 # Customers
+
+The customers are donation projects for well construction in developing countries, the government in developing countries and non-governmental organization NGOs, especially UNICEF.
+
+A distribution and testing of the application will initially take place through UNICEF and through people who accompany projects in Ethiopia within the framework of a voluntary social year.
 
 # Competitive Analysis
 
@@ -37,22 +56,6 @@ Since the company is not profit-oriented, the legal form
 
 # Risk Analysis
 
-
-
-
-# Summary
-
-The Well Water Maintenance project supports the self-administration of water projects in countries with difficult access to clean drinking water. It is a well management system that enables the self-management of wells. UNICEF has appointed local well committees for the self-managed maintenance of the wells. These committees are formed by the villagers and have the task of maintaining the wells. The committees are an important element in ensuring a constant supply of drinking water, as there must be responsible persons and technicians on site to maintain the wells. If there are no responsible persons in a village with wells, it was found that the wells decay very quickly after construction and access to drinking water is no longer possible. 
-
-The special thing about this project is that the management of the wells is made transparent. 
-Every villager can find wells with the help of the application and report errors immediately. The technician is informed and can locate the well and correct the fault on site with the help of instructions. If parts need to be ordered, they can be ordered immediately from the warehouse or from the well builder via the application. The NGO's see the condition of the wells and can collect donations for defective wells if reinvestment in components is necessary.
-Donors can also channel their donations directly into projects or components. This creates a transparent network of people responsible for the continuous supply of drinking water.
-
-Customers are well constructors, the government in developing countries and non-governmental organization (NGO)s, especially UNICEF. A dissemination and testing of the application is planned through UNICEF and through people who accompany projects in Ethiopia within the framework of a voluntary social year.
-
-
-
-There are risks in the establishment of the application in the villages. The water committees must see the application as support for their work. Furthermore, the creation of a network is only possible if everyone participates. NGOs, well constructors, water committee members, donors and villagers must see an added value in the use of the application. In the first few years, the costs could pose a risk. If NGO's have no funds left for the application, the application will not be financeable.
 
 # Sources
 
