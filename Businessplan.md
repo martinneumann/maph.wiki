@@ -48,9 +48,15 @@ A distribution and testing of the application will initially take place through 
 
 # Competitive Analysis
 
+The application has no comparable competitor.
+
 # Channel
 
+NGOs that build wells in developing countries and promote self-reliant maintenance are the main addressees for the distribution of the WellisWell application. Feedback is obtained directly on site, first from the water committees and later from the villagers.
+
 # Marketing
+
+One marketing strategy could be cooperation with water companies like St. Leonhards [5]. They sell living water in organic shops. In order to draw attention to the necessity that access to clean water cannot be taken for granted, donations could be made for each purchase of a bottle.
 
 # Financing
 
@@ -61,3 +67,9 @@ A distribution and testing of the application will initially take place through 
 
 1. [Medical Device Law](https://www.gesetze-im-internet.de/mpg/__3.html)
 2. [Global Causes of Child Death](https://www.unicef.de/blob/8788/3448c4c9f105cc6989d3f2ad1392f938/i0086-mein-recht-auf-wasser-2013-pdf-data.pdf)
+
+1. [Lebenshaltungskosten](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-haushaltstyp-lwr.html?view=main)
+2. [Netto-Brutto-Rechner](https://www.rechner.pro/netto-brutto-rechner/)
+3. [Versicherungen für Selbständige](https://www.cosmosdirekt.de/lebenssituation/selbststaendigkeit/)
+4. [Rechtsform](https://www.fuer-gruender.de/wissen/existenzgruendung-planen/recht-und-steuern/rechtsform/ggmbh/)
+5. [St.Leonhards](https://www.st-leonhards-quellen.de/)
