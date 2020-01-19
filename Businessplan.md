@@ -80,8 +80,8 @@ In the first few years, the costs could pose a risk. If NGOs have no donations l
 
 # Sources
 
-1. [Lebenshaltungskosten](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-haushaltstyp-lwr.html?view=main)
-2. [Netto-Brutto-Rechner](https://www.rechner.pro/netto-brutto-rechner/)
-3. [Versicherungen für Selbständige](https://www.cosmosdirekt.de/lebenssituation/selbststaendigkeit/)
-4. [Rechtsform](https://www.fuer-gruender.de/wissen/existenzgruendung-planen/recht-und-steuern/rechtsform/ggmbh/)
+1. [Living costs](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-haushaltstyp-lwr.html?view=main)
+2. [Netto-Brutto-Calculator](https://www.rechner.pro/netto-brutto-rechner/)
+3. [Insurances](https://www.cosmosdirekt.de/lebenssituation/selbststaendigkeit/)
+4. [Legal Form](https://www.fuer-gruender.de/wissen/existenzgruendung-planen/recht-und-steuern/rechtsform/ggmbh/)
 5. [St.Leonhards](https://www.st-leonhards-quellen.de/)
