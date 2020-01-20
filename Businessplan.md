@@ -92,6 +92,8 @@ NGOs that build wells in developing countries and promote self-reliant maintenan
 
 One marketing strategy could be cooperation with water companies like St. Leonhards [5]. They sell living water in organic shops. In order to draw attention to the necessity that access to clean water cannot be taken for granted, donations could be made for each purchase of a bottle.
 
+Most NGO's projects for construction and maintenance fountains intends that local population shall pay the costs. Several concepts based on vision that the costs for maintenance are compensated by the profits from the sale of drinking water [1]. TODO
+
 # Financing
 
 The financing is shown in detail in the Financing table. All costs incurred are listed there. The WellisWell company does not have any calculations of turnover and profits, as the company is a non-profit enterprise. The goal is to provide a constant access to clean water in developing countries. The company is financed by support programs and donations, which are collected by donation projects or development policy organs of the United Nations such as UNICEF. Living costs, liquidity and investments are considered.
