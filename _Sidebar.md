@@ -1,11 +1,6 @@
 # Project: WellisWell
 * [Home][home]
 
-## General Project Information
-* [Fountain Maintenance][fountain]
-* [Predictive Maintenance][predictive]
-* [Regions for Waterprojects in Africa][regions]
-
 ## Businessplan
 * [Businessplan][businessplan]
 * [Business Model Canvas][canvas]
