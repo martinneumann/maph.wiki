@@ -92,7 +92,7 @@ NGOs that build wells in developing countries and promote self-reliant maintenan
 
 One marketing strategy could be cooperation with water companies like St. Leonhards [5]. They sell living water in organic shops. In order to draw attention to the necessity that access to clean water cannot be taken for granted, donations could be made for each purchase of a bottle.
 
-Most NGO's projects for construction and maintenance fountains intends that local population shall pay the costs. Several concepts based on vision that the costs for maintenance are compensated by the profits from the sale of drinking water [1]. TODO
+Most NGO's projects for construction and maintenance fountains intends that local population shall pay the costs. Several concepts based on vision that the costs for maintenance are compensated by the profits from the sale of drinking water [6].
 
 # Financing
 
@@ -121,3 +121,4 @@ In the first few years, the costs could pose a risk. If NGOs have no donations l
 3. [Insurances](https://www.cosmosdirekt.de/lebenssituation/selbststaendigkeit/)
 4. [Legal Form](https://www.fuer-gruender.de/wissen/existenzgruendung-planen/recht-und-steuern/rechtsform/ggmbh/)
 5. [St.Leonhards](https://www.st-leonhards-quellen.de/)
+6. [municipal cooperation](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwjpneiI6-HlAhWS6aQKHcY9BJIQFjAAegQIBBAC&url=https%3A%2F%2Fskew.engagement-global.de%2Fpublikationen-archiv.html%3Ffile%3Dfiles%2F2_Mediathek%2FMediathek_Microsites%2FSKEW%2FPublikationen%2FPublikationen_Archiv%2FSchriftenreihe_Material%2Fskew_material_nr40_kommunale_dreieckspartnerschaften_modellprojekt.pdf&usg=AOvVaw2dTMHEBAB5aft4f3Cx2GXt)
