@@ -25,6 +25,8 @@ Through a series of pages and API calls, users can create, update and delete new
 * Class functions have another .dart file, e.g. `WellMarkerLibrary.dart`
 * All API calls are located in `Functions.dart` and return `http.Response` types that must be handled in their respective functions that retrieve such objects.
 
+## Page structure
+
 Every app page has their own .dart file. They are:
 
 * `AddWell.dart` for creating new wells
@@ -37,6 +39,13 @@ Every app page has their own .dart file. They are:
 * `WellMap.dart` is the main screen that displays a world map and wells on top of it
 * `WellOverview.dart` shows a list of all wells. It is meant as a tool for administrators to have a quick overview over different wells and their status.
 * `WellUpdate.dart` is a form that lets users change a well's information data
+
+## Map
+
+This app uses open street map provided by [Mapbox](https://www.mapbox.com/). There is a repository that describes the integration of [Flutter Map.](https://github.com/johnpryan/flutter_map) The app also includes  a framework to cluster nearby markers on the map called [flutter map marker cluster](https://github.com/lpongetti/flutter_map_marker_cluster).
+
+For saving well data, the app uses the class `WellMarker` to combine well data with the marker view. All functions to create/update WellMarker objects are available in the `WellMarkerLibary`. The WellMarkerLibary loads the existings types of well only once.
+
 
 # Database and API
 
