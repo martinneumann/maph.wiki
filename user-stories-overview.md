@@ -38,15 +38,16 @@ Table 1: Overview status of the project
 |4.3|As a technician, I want to delete a well if damaged is to high for repairing else Users don‘t know if well can‘t used.	|done|
 |4.4|As a user, I want to update status of well if local user recongize an issue. Else technician or NGO needs longer to repair this issue.	|done|
 |5         |Users can order/issue maintenance tasks|in progress|
-|6         |||
-|7         |||
-|8         |As a user, I want to report an issue from well. Else technician knows issue later because technician checks the well in longer time intervals.|done|
-|9         |As a technician, I can change status of maintenance task form open to progress and/or done. Users can‘t see status of progress.|done|
-|10        |As a user, I want to see status of maintenance task. Else I don‘t know status of task.|open|
-|11|Users can find out what is out of order at the well.|in progress|
-|12|As a techincian and well user I need a tutorial how to find out what is out of order at the well. Else I am not able to repair the well.|in progress|
-|13|As a well user I need a address where I can report what is defective. Else I cannot use the well because the technician cannot repair the well due to the fact that nobody knows what is wrong with the well.|open|
-|14|As a technician I need a help function (chat) when I cannot find out with the tutorial what is wrong with the well.|open|
+|5.1|As a technician, I want to order spart parts for repairing. Else well can‘t repair and it is not usable.	|open|
+|5.2|As a NGO member, I want to order spart parts for local technician. Else technician have to wait longer to get spart parts.	|open|
+|5.3        |As a user, I want to report an issue from well. Else technician knows issue later because technician checks the well in longer time intervals.|done|
+|5.4         |As a technician, I can change status of maintenance task form open to progress and/or done. Users can‘t see status of progress.|done|
+|5.5        |As a user, I want to see status of maintenance task. Else I don‘t know status of task.|open|
+|6|Users can find out what is out of order at the well.|in progress|
+|6.1|As a techincian and well user I need a tutorial how to find out what is out of order at the well. Else I am not able to repair the well.|in progress|
+|6.2|As a well user I need a address where I can report what is defective. Else I cannot use the well because the technician cannot repair the well due to the fact that nobody knows what is wrong with the well.|open|
+|6.3|As a well user I need a address where I can report what was defective and what I have done to get the well working. Else the technician do not know what issues the well had in the past. relates to malfunction report|open|
+|6.4|As a technician I need a help function (chat) when I cannot find out with the tutorial what is wrong with the well.|open|
 |15|Users can receive information about how to repair a well||
 |16|As a technician I need a manual of the well, where I can find the location of the well parts and a description what kind of part it is for example a partnumber. Else I am not able to find the replacement part in the well and cannot order and replace the correct replacement part.> relates to story order defective parts.|done|
 |17|As a technician I need a step by step description how to replace a defective well part. Else I am not able to change the defective part and get the well working.|done|
