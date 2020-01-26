@@ -1,10 +1,11 @@
 # User stories logbook
 
 The following table logs the status of the user stories.
-Four possible stati are defined. 
-- <span style="background-color:lightgrey"/>todo 
+Four possible status are defined. 
+
+- <span style="background-color:lightgrey"/>open
 	- is set when the story needs to be work.
-- <span style="background-color:lime"/>pass
+- <span style="background-color:lime"/>done
 	- is set when the story is ready and merged into the master-branch
 - <span style="background-color:red"/>error
 	- is set when the story 
@@ -15,15 +16,18 @@ Table 1: Overview status of the project
 
 | Story-ID | User Story | Status                                     |
 |----------|------------|--------------------------------------------|
-|1         |         |<span style="background-color:lightgrey"/>todo |
-|2         |||
-|3         |||
-|4         |||
-|5         |||
+|1         | Users can find wells using a map     |done|
+|2         |Users can see the status and further information of a well|done|
+|3         |Users can see a well's maintenance history|open|
+|4         |Users can create, update or delete wells in the map|done|
+|5         |Users can order/issue maintenance tasks|in progress|
 |6         |||
 |7         |||
-|8         |||
-|9         |||
-|10        |||
-
-
+|8         |As a user, I want to report an issue from well. Else technician knows issue later because technician checks the well in longer time intervals.|done|
+|9         |As a technician, I can change status of maintenance task form open to progress and/or done. Users can‘t see status of progress.|done|
+|10        |As a user, I want to see status of maintenance task. Else I don‘t know status of task.|open|
+|11|Users can find out what is out of order at the well.|in progress|
+|12|||
+|12|||
+|12|||
+|12|||
