@@ -1,4 +1,4 @@
-*For development, check the [development guide.](https://github.com/martinneumann/maph/wiki/Development-Guide)*
+*For development, check the [development guide.](https://github.com/martinneumann/maph/wiki/Developer-Guide)*
 
 # Well\<is\>Well
 
