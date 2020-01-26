@@ -1,11 +1,17 @@
 # Project: WellisWell
 * [Home][home]
+* [Features][features]
+
+## Development
+* [Database Structure][datastructure]
+* [Life Cycles][lifecycles]
 * [Developer Guide][developer-guide]
 
 ## Businessplan
 * [Businessplan][businessplan]
 * [Business Model Canvas][canvas]
 * [Finance Plan][finance]
+
 ## Projectmanagement
 * [[WIP]:User Story Worksheet][userstory]
 * [Backlog][backlog]
@@ -13,10 +19,7 @@
 * [Detailed User Stories][detailedus]
 * [User Stories Table][tableus]
 
-## Development
-* [Database Structure][datastructure]
-* [Life Cycles][lifecycles]
-* [App Architecture][app-architecture]
+
 
 [home]: https://github.com/martinneumann/maph/wiki
 [fountain]: https://github.com/martinneumann/maph/wiki/Fountain-maintenance
@@ -32,5 +35,5 @@
 [canvas]: https://github.com/martinneumann/maph/wiki/Business-Model-Canvas
 [predictive]: https://github.com/martinneumann/maph/wiki/Predictive-Maintenance
 [finance]: https://github.com/martinneumann/maph/wiki/Finance-Plan
-[app-architecture]: https://github.com/martinneumann/maph/wiki/App---Architecture
+[features]: https://github.com/martinneumann/maph/wiki/Features
 [developer-guide]: https://github.com/martinneumann/maph/wiki/Developer-Guide
