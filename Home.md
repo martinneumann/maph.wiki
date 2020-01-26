@@ -1,6 +1,6 @@
 *For development, check the [development guide.](https://github.com/martinneumann/maph/wiki/Development-Guide)*
 
-# WellisWell
+# Well\<is\>Well
 
 The application "WellisWell" aims to support NGOs and local governments to maintain the local population's access to clean drinking water by providing a reporting mechanism for defect wells.
 
