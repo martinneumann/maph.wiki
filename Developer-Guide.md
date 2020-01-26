@@ -20,7 +20,19 @@ Through a series of pages and API calls, users can create, update and delete new
 * Classes have their own .dart file, e.g. `WellMarker.dart`
 * Class functions have another .dart file, e.g. `WellMarkerLibrary.dart`
 * All API calls are located in `Functions.dart` and return `http.Response` types that must be handled in their respective functions that retrieve such objects.
-* Every app page has their own .dart file. They are:
+
+Every app page has their own .dart file. They are:
+
+* `AddWell.dart` for creating new wells
+* `IssueDetails.dart` for displaying detailed information about an issue when a user taps on it through the well information screen
+* `PrivacyPolicy.dart` displays the privacy policy from the main context menu
+* `RepairInformation.dart` shows a step-by-step guide on how to fix a well (mock up as of 26/01/2020)
+* `ReportWell.dart` contains a form to report a broken well 
+* `Settings.dart` is a settings page the user can access through the main context menu
+* `WellInfo.dart`is a display page of well information that appears when a user taps on a well in the main map screen
+* `WellMap.dart` is the main screen that displays a world map and wells on top of it
+* `WellOverview.dart` shows a list of all wells. It is meant as a tool for administrators to have a quick overview over different wells and their status.
+* `WellUpdate.dart` is a form that lets users change a well's information data
 
 
 
