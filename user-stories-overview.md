@@ -28,7 +28,15 @@ Table 1: Overview status of the project
 |2.5|As a user, I want to see the well‘s responsible party. Else I do not know which person to contact when I have questions about the well.	|done|
 |2.6|As a user, I want to see the well‘s specification (company, …) to get information who installed the well and to see where my donations went. Else there would be less transparency in the app.	|done|	
 |3         |Users can see a well's maintenance history|open|
+|3.1|As a user, I want to see a well‘s history (creation, maintenance) with dates and what was done. Else the process would not be transparent. The history should also contain information about when users changed the information so I can verify the completeness and veracity of the information.	|done|
+|3.2|As a technician, I need to be able to add maintenance protocols to the history. Else I won‘t be able to enter a new maintenance protocol for transparency.	|done|
+|3.3|As a technician, I need to be able to enter maintenance task information, parts, responsible company, responsible committee, costs, effort, receipts, funding information so users can get informed about the project. Else the process would not be transparent.	|done|
+|3.4|As a general user, I want to be able to export the information in a report sheet so I can use it as a proof of the well‘s status. Else I could not use the information in official uses.	|done|
 |4         |Users can create, update or delete wells in the map|done|
+|4.1|As a technician, I want to update the status of well like from construction to fine. Else users don‘t know if well is repaired.	|done|
+|4.2|As NGO member or technician, I want to add a new well. Else Users don‘t know about new well.	|done|
+|4.3|As a technician, I want to delete a well if damaged is to high for repairing else Users don‘t know if well can‘t used.	|done|
+|4.4|As a user, I want to update status of well if local user recongize an issue. Else technician or NGO needs longer to repair this issue.	|done|
 |5         |Users can order/issue maintenance tasks|in progress|
 |6         |||
 |7         |||
