@@ -48,9 +48,21 @@ Table 1: Overview status of the project
 |6.2|As a well user I need a address where I can report what is defective. Else I cannot use the well because the technician cannot repair the well due to the fact that nobody knows what is wrong with the well.|open|
 |6.3|As a well user I need a address where I can report what was defective and what I have done to get the well working. Else the technician do not know what issues the well had in the past. relates to malfunction report|open|
 |6.4|As a technician I need a help function (chat) when I cannot find out with the tutorial what is wrong with the well.|open|
-|15|Users can receive information about how to repair a well||
-|16|As a technician I need a manual of the well, where I can find the location of the well parts and a description what kind of part it is for example a partnumber. Else I am not able to find the replacement part in the well and cannot order and replace the correct replacement part.> relates to story order defective parts.|done|
-|17|As a technician I need a step by step description how to replace a defective well part. Else I am not able to change the defective part and get the well working.|done|
-|18|Users can report well malfunction|done|
-|19|||
-|20|||
+|7|Users can receive information about how to repair a well|done|
+|7.1|As a technician I need a manual of the well, where I can find the location of the well parts and a description what kind of part it is for example a partnumber. Else I am not able to find the replacement part in the well and cannot order and replace the correct replacement part.> relates to story order defective parts.|done|
+|7.2|As a technician I need a step by step description how to replace a defective well part. Else I am not able to change the defective part and get the well working.|done|
+|8|Users can report well malfunction|done|
+|8.1|As a user I want to report the malfunction of a well to the responsive. Else it could take some time until I can use it again.	|done|
+|8.2|As a user I want to give specific information about the broken parts of the well. Else a maintenance could need longer than necessary.	|done|
+|9|Users can receive data about the drinking water coverage	|open|
+|10|Well financial information is available in the application|in progress|
+|10.1|As a general user, I want to be able to see a well‘s financial information in a specific page of the application. Financial information includes funding, maintenance costs and who was responsible for each transaction, whether credits were granted and what the status of each credit is. Else, the process of maintaining a well would not be transparent and might cause corruption or inefficient use of community funds.
+|in progress|
+|10.2|As a government official, I want to be able to add financial information to a well. I need to be able to add receipts, plans, credit information and contact information about benefactors as well as banks and receiving parties, such as drilling companies. Else I would not be able to track the financial state of a project.
+|done|
+|10.3|As a member of a water committee, I want to be able to provide comprehensive information about the well for the population that includes return of investment figures that concern the price of the water and maintenance costs so that users can understand the water cost. Else well users might be confused about water costs.This can be done in a table or list of processes that took place during financiation and sales.
+|done|
+|10.4|As a member of a water committee, I want the application to track water sales as well as earnings from each day so that users can see that funds get used for maintenance. Financial information about water sales and amount of water in the well need to coincide. Else people might lose trust in the water committee.
+|done|
+|10.5|As a general user, I want the app to ensure that financial information provided is trustful. In case it is not, I want to be able to verify it and be able to report wrong information to an authority and export a report of all information and receipts as well as responsible people that added that information. Financial information input should have a detailed history about changes made so that I can track it and verify it. Else there would be no way for me to check on the veracity of the information.
+|done|
