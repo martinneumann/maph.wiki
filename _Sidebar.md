@@ -1,11 +1,13 @@
-# Project: WellisWell
+# Project: Well\<is\>Well
 * [Home][home]
+* [Vision][vision]
 * [Features][features]
 
 ## Development
+* [Developer Guide][developer-guide]
 * [Database Structure][datastructure]
 * [Life Cycles][lifecycles]
-* [Developer Guide][developer-guide]
+
 
 ## Businessplan
 * [Businessplan][businessplan]
@@ -13,11 +15,9 @@
 * [Finance Plan][finance]
 
 ## Projectmanagement
-* [[WIP]:User Story Worksheet][userstory]
-* [Backlog][backlog]
-* [User Stories Overview][userstoriesoverview]
-* [Detailed User Stories][detailedus]
 * [User Stories Table][tableus]
+* [User Stories Detailed ][detailedus]
+* [User Stories Progress][userstoriesoverview]
 
 
 
@@ -25,7 +25,7 @@
 [fountain]: https://github.com/martinneumann/maph/wiki/Fountain-maintenance
 [regions]: https://github.com/martinneumann/maph/wiki/Regions-for-waterprojects-in-africa
 [userstory]: https://github.com/martinneumann/maph/wiki/%5BWork-in-Progress%5D-User-story-work-sheet
-[backlog]: https://github.com/martinneumann/maph/wiki/Backlog
+[vision]: https://github.com/martinneumann/maph/wiki/Vision
 [userstoriesoverview]: https://github.com/martinneumann/maph/wiki/user-stories-overview
 [detailedus]: https://github.com/martinneumann/maph/wiki/detailed-user-stories
 [tableus]: https://github.com/martinneumann/maph/wiki/User-Stories-Table
