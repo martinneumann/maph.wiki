@@ -1,5 +1,7 @@
 # Introduction
 
+Well\<is\>Well is a mobile application that runs on Flutter. For information on installing Flutter, check the [official documentation.](https://flutter.dev/docs/get-started/install)
+
 Most of the relevant code for this application can be found in the `/well_control/lib/` folder. For more information on the pages, see section **Developing for Well\<is\>Well.
 
 # How to use
@@ -36,10 +38,8 @@ Every app page has their own .dart file. They are:
 * `WellOverview.dart` shows a list of all wells. It is meant as a tool for administrators to have a quick overview over different wells and their status.
 * `WellUpdate.dart` is a form that lets users change a well's information data
 
-
-
 # Database and API
 
 You can find the Swagger site of the Well API [here.](https://wellapi.azurewebsites.net/index.html)
 
-The API offers CRUD operations of `Wells` and `Issues`. For documentation, see the aforementioned [Swagger page.](https://wellapi.azurewebsites.net/index.html)
+The API offers CRUD operations of `Wells` and `Issues`. For documentation, see the aforementioned [Swagger page.](https://wellapi.azurewebsites.net/index.html) Note that some of the fields when doing `POST` requests are nullable, whch means that they can be empty.
