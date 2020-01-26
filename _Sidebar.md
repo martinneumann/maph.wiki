@@ -15,6 +15,7 @@
 ## Development
 * [Database Structure][datastructure]
 * [Life Cycles][lifecycles]
+* [App Architecture][[app-architecture]]
 
 [home]: https://github.com/martinneumann/maph/wiki
 [fountain]: https://github.com/martinneumann/maph/wiki/Fountain-maintenance
@@ -30,3 +31,4 @@
 [canvas]: https://github.com/martinneumann/maph/wiki/Business-Model-Canvas
 [predictive]: https://github.com/martinneumann/maph/wiki/Predictive-Maintenance
 [finance]: https://github.com/martinneumann/maph/wiki/Finance-Plan
+[app-architecture]: https://github.com/martinneumann/maph/wiki/App---Architecture
