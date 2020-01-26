@@ -1,4 +1,3 @@
-# Database scheme
 <img src="https://i.imgur.com/yMsKWOL.jpg" width=800 />
 
 # Necessary API calls
