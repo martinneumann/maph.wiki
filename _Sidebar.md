@@ -1,6 +1,6 @@
 # Project: WellisWell
 * [Home][home]
-* [Developer Guide][Developer-Guide]
+* [Developer Guide][developer-guide]
 
 ## Businessplan
 * [Businessplan][businessplan]
@@ -33,3 +33,4 @@
 [predictive]: https://github.com/martinneumann/maph/wiki/Predictive-Maintenance
 [finance]: https://github.com/martinneumann/maph/wiki/Finance-Plan
 [app-architecture]: https://github.com/martinneumann/maph/wiki/App---Architecture
+[developer-guide]: https://github.com/martinneumann/maph/wiki/Developer-Guide
