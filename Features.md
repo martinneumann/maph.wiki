@@ -1,9 +1,13 @@
 # Well Overview
 * Overview shows all available wells in a list. Users can click on that to see more information.
 
+![Well Overview Map](https://i.imgur.com/8NV7EZ8.jpg)
+
 # Well Information
 * That view consits of several text fields, which show well data of custom well.
 * At the bottom, view has several button to link user further on other views.
+
+![Well Info Page](https://i.imgur.com/QJjgoHF.jpg)
 
 # Add Well
 * View provides form to create new well in database and on map.
@@ -18,5 +22,8 @@
 
 # Report Well
 
+# Settings
 
-# Settings, Repair Information, Privacy Policy
+# Repair Information 
+
+# Privacy Policy
