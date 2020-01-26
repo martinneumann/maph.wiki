@@ -52,3 +52,9 @@ For saving well data, the app uses the class `WellMarker` to combine well data w
 You can find the Swagger site of the Well API [here.](https://wellapi.azurewebsites.net/index.html)
 
 The API offers CRUD operations of `Wells` and `Issues`. For documentation, see the aforementioned [Swagger page.](https://wellapi.azurewebsites.net/index.html) Note that some of the fields when doing `POST` requests are nullable, whch means that they can be empty.
+
+## Developing new API requests
+
+You can add new Controller under WellAPI or select a current one.
+Requests can be added in controller. 
+The Api uses mainly a Database and to add new Database calls you have to create a function in DB.cs and a SQLCommand in the SQLQuerry.cs
