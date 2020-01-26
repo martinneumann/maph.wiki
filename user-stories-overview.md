@@ -17,7 +17,16 @@ Table 1: Overview status of the project
 | Story-ID | User Story | Status                                     |
 |----------|------------|--------------------------------------------|
 |1         | Users can find wells using a map     |done|
+|1.1|As an application user, I can see wells on a map as icons so I can find a well‘s location. Else I won‘t be able to find it.	|done|
+|1.2|As an application user, I can enter my own location so that I can find my position in the map. Else iI won‘t be able to find my own location as fast as possible.|done|
+|1.3|As an application user, I need to be able to find wells close to locations like towns or villages I enter into the application so I can find wells near to those locations.|done|		
 |2         |Users can see the status and further information of a well|done|
+|2.1|As a user, I want to see the status of the wells in the map with color coded icons so I can identify a well‘s status easily. Else it will be hard to find out a well‘s status.|done|
+|2.2|As a user, I want to be able to report a malfunction (or anything wrong with a well) in the application so that the public is informed about the well‘s status. Else a (confirmed) report would take a long time.	|done|
+|2.3|As a technician, I need to be able to change a well‘s status according to its functionality so that users can be informed about the well‘s status. Else users don't know when a well is broken or working again.	|done|
+|2.4|As a user, I want to see the water‘s price of a well so I can plan my expenses. Else I might not have enough money to pay my water.	|done|
+|2.5|As a user, I want to see the well‘s responsible party. Else I do not know which person to contact when I have questions about the well.	|done|
+|2.6|As a user, I want to see the well‘s specification (company, …) to get information who installed the well and to see where my donations went. Else there would be less transparency in the app.	|done|	
 |3         |Users can see a well's maintenance history|open|
 |4         |Users can create, update or delete wells in the map|done|
 |5         |Users can order/issue maintenance tasks|in progress|
