@@ -15,7 +15,7 @@
 ## Development
 * [Database Structure][datastructure]
 * [Life Cycles][lifecycles]
-* [App Architecture][[app-architecture]]
+* [App Architecture][app-architecture]
 
 [home]: https://github.com/martinneumann/maph/wiki
 [fountain]: https://github.com/martinneumann/maph/wiki/Fountain-maintenance
