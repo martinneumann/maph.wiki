@@ -1,5 +1,6 @@
 # Project: WellisWell
 * [Home][home]
+* [Developer Guide][Developer Guide]
 
 ## Businessplan
 * [Businessplan][businessplan]
