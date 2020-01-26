@@ -1,4 +1,4 @@
-![ERM Diagramm](https://github.com/martinneumann/maph/tree/master/docs/data-structure/ERM.png)
+![](https://github.com/martinneumann/maph/blob/master/docs/data-structure/ERM.png?raw=true)
 
 # Necessary API calls
 
