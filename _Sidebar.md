@@ -5,7 +5,7 @@
 * [Businessplan][businessplan]
 * [Business Model Canvas][canvas]
 * [Finance Plan][finance]
-## Projectmanagemnt
+## Projectmanagement
 * [[WIP]:User Story Worksheet][userstory]
 * [Backlog][backlog]
 * [User Stories Overview][userstoriesoverview]
