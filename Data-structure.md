@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/yMsKWOL.jpg" width=800 />
+![ERM Diagramm](https://github.com/martinneumann/maph/tree/master/docs/data-structure/ERM.png)
 
 # Necessary API calls
 
