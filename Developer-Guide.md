@@ -8,7 +8,7 @@ Most of the relevant code for this application can be found in the `/well_contro
 
 Well\<is\>Well's documentation contains:
 
-* A developer guide about basic concepts the application uses
+* This developer guide about basic concepts the application uses
 * A detailed technical documentation generated with Dartdoc [here](https://github.com/martinneumann/maph/tree/master/well_control/doc/api)
 
 # Core concepts
