@@ -1,12 +1,12 @@
 ### Done
 
-* Users can see wells on a map
-* Users can search for wells in their vicinity
-* Users can see a list of all wells
-* User can create/update/delete wells
-* Users can report wells
-* Technicians can update a well's issue status: confirm issues, solve them
-* Mock for user roles exists
+- [x] Users can see wells on a map
+- [x] Users can search for wells in their vicinity
+- [x] Users can see a list of all wells
+- [x] User can create/update/delete wells
+- [x] Users can report wells
+- [x] Technicians can update a well's issue status: confirm issues, solve them
+- [x] Mock for user roles exists
 
 ### Future features
 
