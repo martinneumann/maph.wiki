@@ -1,16 +1,25 @@
 # User stories logbook
 
-The following table logs the status of the user stories.
-Four possible status are defined. 
+### Done
 
-- <span style="background-color:lightgrey"/>open
-	- is set when the story needs to be work.
-- <span style="background-color:lime"/>done
-	- is set when the story is ready and merged into the master-branch
-- <span style="background-color:red"/>error
-	- is set when the story 
-- <span style="background-color:yellow"/>in progress
-	- is set when the story is in work
+- [x] Users can see wells on a map
+- [x] Users can search for wells in their vicinity
+- [x] Users can see a list of all wells
+- [x] User can create/update/delete wells
+- [x] Users can report wells
+- [x] Technicians can update a well's issue status: confirm issues, solve them
+- [x] Mock for user roles exists
+
+### Future features
+
+- [ ] wells display a status history: what was repaired, when, and what was the cost
+- [ ] Technicians can change the well status in a more detailed manner
+- [ ] Governments can find statistics about water coverage in their area
+- [ ] Part predictive maintenance is shown for all well parts
+- [ ] Detailed user roles for general user (no login needed), administrator (CRUD wells etc.) and technicians (can solve well issues) exist
+
+
+The following table logs the status of the user stories in detail.
 
 Table 1: Overview status of the project
 
@@ -61,3 +70,14 @@ Table 1: Overview status of the project
 |10.3|As a member of a water committee, I want to be able to provide comprehensive information about the well for the population that includes return of investment figures that concern the price of the water and maintenance costs so that users can understand the water cost. Else well users might be confused about water costs.This can be done in a table or list of processes that took place during financiation and sales.|done|
 |10.4|As a member of a water committee, I want the application to track water sales as well as earnings from each day so that users can see that funds get used for maintenance. Financial information about water sales and amount of water in the well need to coincide. Else people might lose trust in the water committee.|done|
 |10.5|As a general user, I want the app to ensure that financial information provided is trustful. In case it is not, I want to be able to verify it and be able to report wrong information to an authority and export a report of all information and receipts as well as responsible people that added that information. Financial information input should have a detailed history about changes made so that I can track it and verify it. Else there would be no way for me to check on the veracity of the information.|done|
+
+Four possible status are defined. 
+
+- <span style="background-color:lightgrey"/>open
+	- is set when the story needs to be work.
+- <span style="background-color:lime"/>done
+	- is set when the story is ready and merged into the master-branch
+- <span style="background-color:red"/>error
+	- is set when the story 
+- <span style="background-color:yellow"/>in progress
+	- is set when the story is in work
