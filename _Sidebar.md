@@ -2,7 +2,7 @@
 * [Home][home]
 * [Vision][vision]
 * [Features][features]
-* [Development Roadmap][development-roadmap]
+
 
 ## Development
 * [Developer Guide][developer-guide]
