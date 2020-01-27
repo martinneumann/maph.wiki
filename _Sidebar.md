@@ -2,6 +2,7 @@
 * [Home][home]
 * [Vision][vision]
 * [Features][features]
+* [Development Roadmap][development-roadmap]
 
 ## Development
 * [Developer Guide][developer-guide]
@@ -37,3 +38,4 @@
 [finance]: https://github.com/martinneumann/maph/wiki/Finance-Plan
 [features]: https://github.com/martinneumann/maph/wiki/Features
 [developer-guide]: https://github.com/martinneumann/maph/wiki/Developer-Guide
+[development-roadmap]: https://github.com/martinneumann/maph/wiki/Development-Roadmap
