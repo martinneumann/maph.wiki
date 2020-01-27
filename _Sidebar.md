@@ -7,7 +7,7 @@
 ## Development
 * [Developer Guide][developer-guide]
 * [Database Structure][datastructure]
-* [Life Cycles][lifecycles]
+* [User Roles Access][userroles]
 
 
 ## Businessplan
@@ -31,7 +31,7 @@
 [detailedus]: https://github.com/martinneumann/maph/wiki/detailed-user-stories
 [tableus]: https://github.com/martinneumann/maph/wiki/User-Stories-Table
 [datastructure]: https://github.com/martinneumann/maph/wiki/Data-structure
-[lifecycles]: https://github.com/martinneumann/maph/wiki/Life-Cycles
+[userroles]: https://github.com/martinneumann/maph/wiki/User-Roles-with-Authentication
 [businessplan]: https://github.com/martinneumann/maph/wiki/Businessplan
 [canvas]: https://github.com/martinneumann/maph/wiki/Business-Model-Canvas
 [predictive]: https://github.com/martinneumann/maph/wiki/Predictive-Maintenance
