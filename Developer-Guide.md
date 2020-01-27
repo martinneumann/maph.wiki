@@ -2,7 +2,7 @@
 
 Well\<is\>Well is a mobile application that runs on Flutter. For information on installing Flutter, check the [official documentation.](https://flutter.dev/docs/get-started/install)
 
-Most of the relevant code for this application can be found in the `/well_control/lib/` folder. For more information on the pages, see section **Developing for Well\<is\>Well**.
+Most of the relevant code for this application can be found in the `/well_control/lib/` folder. For more information on the pages, see section **Developing in the Well\<is\>Well project**.
 
 # How to use
 
